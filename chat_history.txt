@@ -1,0 +1,60 @@
+[2026-07-10 11:44:10] STATE: ROOT
+User: Utsav
+Bot : Unknown intent. Try saying 'hello' or type 'help' to open the nested menu.
+--------------------------------------------------
+[2026-07-10 11:44:17] STATE: GET_NAME
+User: hello
+Bot : Hello! I am the logic engine. Before we proceed, what is your name?
+--------------------------------------------------
+[2026-07-10 11:44:23] STATE: ROOT
+User: Utsav
+Bot : Nice to meet you, Utsav! Your profile is saved in my temporary runtime state.
+--------------------------------------------------
+[2026-07-10 11:44:30] STATE: SUPPORT_MENU
+User: help
+Bot : [Displayed Support Menu Directory Options 1, 2, and 3]
+--------------------------------------------------
+[2026-07-10 11:44:41] STATE: SUPPORT_MENU
+User: 1
+Bot : DecodeLabs Batch 2026 Internships focus on building logic guardrails before scaling to probabilistic models.
+--------------------------------------------------
+[2026-07-10 11:44:45] STATE: SUPPORT_MENU
+User: 2
+Bot : Tech Spec: Running in constant time O(1) matching simulation with standard input sanitization normalization processes.
+--------------------------------------------------
+[2026-07-10 11:44:49] STATE: ROOT
+User: 3
+Bot : Returning to main conversation room.
+--------------------------------------------------
+[2026-07-10 11:46:00] STATE: ROOT
+User: exit
+Bot : Exiting systems. Control layer closed safely. Goodbye!
+--------------------------------------------------
+[2026-07-10 11:46:32] STATE: GET_NAME
+User: HeLLo
+Bot : Hello! I am the logic engine. Before we proceed, what is your name?
+--------------------------------------------------
+[2026-07-10 11:46:36] STATE: ROOT
+User: Utsav
+Bot : Nice to meet you, Utsav! Your profile is saved in my temporary runtime state.
+--------------------------------------------------
+[2026-07-10 11:46:40] STATE: SUPPORT_MENU
+User: help
+Bot : [Displayed Support Menu Directory Options 1, 2, and 3]
+--------------------------------------------------
+[2026-07-10 11:46:42] STATE: SUPPORT_MENU
+User: 1
+Bot : DecodeLabs Batch 2026 Internships focus on building logic guardrails before scaling to probabilistic models.
+--------------------------------------------------
+[2026-07-10 11:46:44] STATE: SUPPORT_MENU
+User: 2
+Bot : Tech Spec: Running in constant time O(1) matching simulation with standard input sanitization normalization processes.
+--------------------------------------------------
+[2026-07-10 11:46:45] STATE: ROOT
+User: 3
+Bot : Returning to main conversation room.
+--------------------------------------------------
+[2026-07-10 11:46:50] STATE: ROOT
+User: exit
+Bot : Exiting systems. Control layer closed safely. Goodbye!
+--------------------------------------------------
